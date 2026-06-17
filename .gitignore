@@ -1,0 +1,23 @@
+# Ignore backend environment variables containing database passwords
+backend/.env
+
+# Ignore downloaded code dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Ignore production build files
+frontend/build/
+.DS_Store
+backend/node_modules/
+frontend/node_modules/
+backend/.env
+
+# Ignore heavy spatial data files and folders
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.geojson
+*.json
+data/
